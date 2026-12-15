@@ -1,4 +1,4 @@
-nimport { EventEmitter } from './EventEmitter';
+import { EventEmitter } from './EventEmitter';
 
 /*
 1) В методе subscribe подпишитесь на событие click с помощью EventEmitter.on(eventName, callback).
